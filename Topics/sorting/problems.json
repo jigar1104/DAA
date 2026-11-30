@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-11-30T08:17:30.527Z",
+  "updatedAt": "2026-11-30T08:17:39.614Z",
   "problems": [
     {
       "frontendId": "179",
@@ -103,7 +103,7 @@
           "filename": "0435-non-overlapping-intervals.cpp",
           "path": "0435-non-overlapping-intervals/0435-non-overlapping-intervals.cpp",
           "sha": "327ed0e3dd2fd47ad605c213580eb042027bf979",
-          "lastSyncedAt": "2026-11-30T06:03:50.618Z"
+          "lastSyncedAt": "2026-11-30T08:17:39.614Z"
         }
       ]
     },
