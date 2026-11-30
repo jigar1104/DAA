@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-11-30T06:09:12.257Z",
+  "updatedAt": "2026-11-30T06:14:15.144Z",
   "problems": [
     {
       "frontendId": "179",
@@ -24,6 +24,26 @@
           "path": "0179-largest-number/0179-largest-number.cpp",
           "sha": "de92df12d774144f070eafeef429d97c25b2c3bd",
           "lastSyncedAt": "2026-11-30T06:04:21.556Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "395",
+      "title": "Longest Substring with At Least K Repeating Characters",
+      "slug": "longest-substring-with-at-least-k-repeating-characters",
+      "problemName": "0395-longest-substring-with-at-least-k-repeating-characters",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-substring-with-at-least-k-repeating-characters/",
+      "folderPath": "0395-longest-substring-with-at-least-k-repeating-characters/",
+      "readmePath": "0395-longest-substring-with-at-least-k-repeating-characters/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0395-longest-substring-with-at-least-k-repeating-characters.cpp",
+          "path": "0395-longest-substring-with-at-least-k-repeating-characters/0395-longest-substring-with-at-least-k-repeating-characters.cpp",
+          "sha": "26b7ce11500c705b4fc7a49ca0e31640984a3a29",
+          "lastSyncedAt": "2026-11-30T06:14:15.144Z"
         }
       ]
     },
