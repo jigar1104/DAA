@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-11-30T05:11:06.924Z",
+  "updatedAt": "2026-11-30T05:12:13.020Z",
   "problems": [
     {
       "frontendId": "217",
@@ -24,6 +24,26 @@
           "path": "0217-contains-duplicate/0217-contains-duplicate.cpp",
           "sha": "468b4eeb02d03fcfe1791658582b335ef9bef110",
           "lastSyncedAt": "2026-11-30T05:00:41.334Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "781",
+      "title": "Rabbits in Forest",
+      "slug": "rabbits-in-forest",
+      "problemName": "0781-rabbits-in-forest",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/rabbits-in-forest/",
+      "folderPath": "0781-rabbits-in-forest/",
+      "readmePath": "0781-rabbits-in-forest/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0781-rabbits-in-forest.cpp",
+          "path": "0781-rabbits-in-forest/0781-rabbits-in-forest.cpp",
+          "sha": "0cfca24ec2529b02740394933f000161fe811459",
+          "lastSyncedAt": "2026-11-30T05:12:13.020Z"
         }
       ]
     },
