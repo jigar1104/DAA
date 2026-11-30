@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-30T08:21:27.590Z",
+  "updatedAt": "2026-11-30T08:21:41.737Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1723,7 +1723,7 @@
           "filename": "3653-xor-after-range-multiplication-queries-i.cpp",
           "path": "3653-xor-after-range-multiplication-queries-i/3653-xor-after-range-multiplication-queries-i.cpp",
           "sha": "41261167a9cc7685303101e4bdf4afb989365c16",
-          "lastSyncedAt": "2026-11-30T06:08:03.464Z"
+          "lastSyncedAt": "2026-11-30T08:21:41.737Z"
         }
       ]
     },
