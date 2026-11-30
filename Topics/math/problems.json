@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-11-30T08:15:19.782Z",
+  "updatedAt": "2026-11-30T08:20:03.541Z",
   "problems": [
     {
       "frontendId": "368",
@@ -203,7 +203,7 @@
           "filename": "3024-type-of-triangle.cpp",
           "path": "3024-type-of-triangle/3024-type-of-triangle.cpp",
           "sha": "310b90f6e7cafafbe8879335cc8607b1421f9bf7",
-          "lastSyncedAt": "2026-11-30T06:05:44.597Z"
+          "lastSyncedAt": "2026-11-30T08:20:03.541Z"
         }
       ]
     }
