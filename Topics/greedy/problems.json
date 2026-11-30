@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-11-30T05:07:15.573Z",
+  "updatedAt": "2026-11-30T05:07:29.251Z",
   "problems": [
     {
       "frontendId": "942",
@@ -184,6 +184,26 @@
           "path": "2037-minimum-number-of-moves-to-seat-everyone/2037-minimum-number-of-moves-to-seat-everyone.cpp",
           "sha": "730c922cf60e2d87f010f0be1642cb30d6029dcc",
           "lastSyncedAt": "2026-11-30T05:05:45.958Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2078",
+      "title": "Two Furthest Houses With Different Colors",
+      "slug": "two-furthest-houses-with-different-colors",
+      "problemName": "2078-two-furthest-houses-with-different-colors",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/two-furthest-houses-with-different-colors/",
+      "folderPath": "2078-two-furthest-houses-with-different-colors/",
+      "readmePath": "2078-two-furthest-houses-with-different-colors/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2078-two-furthest-houses-with-different-colors.cpp",
+          "path": "2078-two-furthest-houses-with-different-colors/2078-two-furthest-houses-with-different-colors.cpp",
+          "sha": "a6c7eea94175ff02c6ea1caa9b767412a0d65d60",
+          "lastSyncedAt": "2026-11-30T05:07:29.251Z"
         }
       ]
     },
