@@ -5,8 +5,28 @@
     "name": "Heap (Priority Queue)",
     "tagId": "61050"
   },
-  "updatedAt": "2026-11-30T05:07:41.974Z",
+  "updatedAt": "2026-11-30T05:13:08.418Z",
   "problems": [
+    {
+      "frontendId": "659",
+      "title": "Split Array into Consecutive Subsequences",
+      "slug": "split-array-into-consecutive-subsequences",
+      "problemName": "0659-split-array-into-consecutive-subsequences",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/split-array-into-consecutive-subsequences/",
+      "folderPath": "0659-split-array-into-consecutive-subsequences/",
+      "readmePath": "0659-split-array-into-consecutive-subsequences/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0659-split-array-into-consecutive-subsequences.cpp",
+          "path": "0659-split-array-into-consecutive-subsequences/0659-split-array-into-consecutive-subsequences.cpp",
+          "sha": "8f3f3a606b2820c8fc2cfdc139fbab5a601031bc",
+          "lastSyncedAt": "2026-11-30T05:13:08.418Z"
+        }
+      ]
+    },
     {
       "frontendId": "2335",
       "title": "Minimum Amount of Time to Fill Cups",
