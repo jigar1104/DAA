@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-30T04:43:53.415Z",
+  "updatedAt": "2026-11-30T04:44:00.865Z",
   "problems": [
     {
       "frontendId": "152",
@@ -44,6 +44,26 @@
           "path": "0217-contains-duplicate/0217-contains-duplicate.cpp",
           "sha": "468b4eeb02d03fcfe1791658582b335ef9bef110",
           "lastSyncedAt": "2026-11-30T04:42:11.022Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "309",
+      "title": "Best Time to Buy and Sell Stock with Cooldown",
+      "slug": "best-time-to-buy-and-sell-stock-with-cooldown",
+      "problemName": "0309-best-time-to-buy-and-sell-stock-with-cooldown",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/",
+      "folderPath": "0309-best-time-to-buy-and-sell-stock-with-cooldown/",
+      "readmePath": "0309-best-time-to-buy-and-sell-stock-with-cooldown/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0309-best-time-to-buy-and-sell-stock-with-cooldown.cpp",
+          "path": "0309-best-time-to-buy-and-sell-stock-with-cooldown/0309-best-time-to-buy-and-sell-stock-with-cooldown.cpp",
+          "sha": "7b550252fcaae8c49f6066db34945a2297762209",
+          "lastSyncedAt": "2026-11-30T04:44:00.865Z"
         }
       ]
     },
