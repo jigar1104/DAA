@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-30T05:47:42.456Z",
+  "updatedAt": "2026-11-30T05:48:59.236Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1023,7 +1023,7 @@
           "filename": "1043-partition-array-for-maximum-sum.cpp",
           "path": "1043-partition-array-for-maximum-sum/1043-partition-array-for-maximum-sum.cpp",
           "sha": "34757d837c7ce6a975e70a35b8b7afcdca90e834",
-          "lastSyncedAt": "2026-11-30T05:27:23.743Z"
+          "lastSyncedAt": "2026-11-30T05:48:59.236Z"
         }
       ]
     },
