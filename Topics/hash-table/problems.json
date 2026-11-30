@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-11-30T05:58:14.305Z",
+  "updatedAt": "2026-11-30T05:58:46.591Z",
   "problems": [
     {
       "frontendId": "1",
@@ -223,7 +223,7 @@
           "filename": "3684-maximize-sum-of-at-most-k-distinct-elements.cpp",
           "path": "3684-maximize-sum-of-at-most-k-distinct-elements/3684-maximize-sum-of-at-most-k-distinct-elements.cpp",
           "sha": "5bb029dcba7dc71a78bd1cf9c0e93e1f44090db8",
-          "lastSyncedAt": "2026-11-30T05:33:02.938Z"
+          "lastSyncedAt": "2026-11-30T05:58:46.591Z"
         }
       ]
     },
