@@ -5,7 +5,7 @@
     "name": "Enumeration",
     "tagId": "61066"
   },
-  "updatedAt": "2026-11-30T05:58:59.330Z",
+  "updatedAt": "2026-11-30T08:14:27.591Z",
   "problems": [
     {
       "frontendId": "3745",
@@ -23,7 +23,7 @@
           "filename": "3745-maximize-expression-of-three-elements.cpp",
           "path": "3745-maximize-expression-of-three-elements/3745-maximize-expression-of-three-elements.cpp",
           "sha": "0a3aaad6dd3dd7e4113a0fd8c8a043367c6932b7",
-          "lastSyncedAt": "2026-11-30T05:58:59.330Z"
+          "lastSyncedAt": "2026-11-30T08:14:27.591Z"
         }
       ]
     }
