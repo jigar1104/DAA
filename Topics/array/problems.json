@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-30T05:10:29.343Z",
+  "updatedAt": "2026-11-30T05:10:56.469Z",
   "problems": [
     {
       "frontendId": "63",
@@ -284,6 +284,26 @@
           "path": "0792-number-of-matching-subsequences/0792-number-of-matching-subsequences.cpp",
           "sha": "dfd91df62f7e30077da52c4101ecc14a087572d5",
           "lastSyncedAt": "2026-11-30T05:01:15.930Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "860",
+      "title": "Lemonade Change",
+      "slug": "lemonade-change",
+      "problemName": "0860-lemonade-change",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/lemonade-change/",
+      "folderPath": "0860-lemonade-change/",
+      "readmePath": "0860-lemonade-change/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0860-lemonade-change.cpp",
+          "path": "0860-lemonade-change/0860-lemonade-change.cpp",
+          "sha": "2a6dd8b7395519a97390d4aa1bc8ee225cfe45c4",
+          "lastSyncedAt": "2026-11-30T05:10:56.469Z"
         }
       ]
     },
