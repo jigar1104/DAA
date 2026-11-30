@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-11-30T05:14:13.794Z",
+  "updatedAt": "2026-11-30T05:14:37.691Z",
   "problems": [
     {
       "frontendId": "217",
@@ -44,6 +44,26 @@
           "path": "0368-largest-divisible-subset/0368-largest-divisible-subset.cpp",
           "sha": "2b0aa055172e4d818db81c326a8a8124a233b2fa",
           "lastSyncedAt": "2026-11-30T05:02:20.379Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "611",
+      "title": "Valid Triangle Number",
+      "slug": "valid-triangle-number",
+      "problemName": "0611-valid-triangle-number",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-triangle-number/",
+      "folderPath": "0611-valid-triangle-number/",
+      "readmePath": "0611-valid-triangle-number/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0611-valid-triangle-number.cpp",
+          "path": "0611-valid-triangle-number/0611-valid-triangle-number.cpp",
+          "sha": "0caac0a7ee592c57cbb55475ec255fd61ee59464",
+          "lastSyncedAt": "2026-11-30T05:14:37.691Z"
         }
       ]
     },
