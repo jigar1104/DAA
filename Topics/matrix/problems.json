@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-11-30T06:09:27.057Z",
+  "updatedAt": "2026-11-30T06:13:56.194Z",
   "problems": [
     {
       "frontendId": "63",
@@ -44,6 +44,26 @@
           "path": "0064-minimum-path-sum/0064-minimum-path-sum.cpp",
           "sha": "8d9c2422c1fc2921ac0a1e0c5b1ade42e9d659c9",
           "lastSyncedAt": "2026-11-30T05:52:21.009Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "427",
+      "title": "Construct Quad Tree",
+      "slug": "construct-quad-tree",
+      "problemName": "0427-construct-quad-tree",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/construct-quad-tree/",
+      "folderPath": "0427-construct-quad-tree/",
+      "readmePath": "0427-construct-quad-tree/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0427-construct-quad-tree.cpp",
+          "path": "0427-construct-quad-tree/0427-construct-quad-tree.cpp",
+          "sha": "5610d848e74a98c3510a0176d26b58100e6c869a",
+          "lastSyncedAt": "2026-11-30T06:13:56.194Z"
         }
       ]
     },
