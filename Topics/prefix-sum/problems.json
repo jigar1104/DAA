@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-11-30T05:57:45.764Z",
+  "updatedAt": "2026-11-30T06:07:19.892Z",
   "problems": [
     {
       "frontendId": "2389",
@@ -83,7 +83,7 @@
           "filename": "3737-count-subarrays-with-majority-element-i.cpp",
           "path": "3737-count-subarrays-with-majority-element-i/3737-count-subarrays-with-majority-element-i.cpp",
           "sha": "f461cc241b810fa49a569699429ec63ac3c3cced",
-          "lastSyncedAt": "2026-11-30T05:20:53.673Z"
+          "lastSyncedAt": "2026-11-30T06:07:19.892Z"
         }
       ]
     }
