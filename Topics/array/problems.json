@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-30T04:43:10.365Z",
+  "updatedAt": "2026-11-30T04:43:31.171Z",
   "problems": [
     {
       "frontendId": "217",
@@ -24,6 +24,26 @@
           "path": "0217-contains-duplicate/0217-contains-duplicate.cpp",
           "sha": "468b4eeb02d03fcfe1791658582b335ef9bef110",
           "lastSyncedAt": "2026-11-30T04:42:11.022Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "518",
+      "title": "Coin Change II",
+      "slug": "coin-change-ii",
+      "problemName": "0518-coin-change-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/coin-change-ii/",
+      "folderPath": "0518-coin-change-ii/",
+      "readmePath": "0518-coin-change-ii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0518-coin-change-ii.cpp",
+          "path": "0518-coin-change-ii/0518-coin-change-ii.cpp",
+          "sha": "e13f0b01c97fd5b970cbf95327448e730190ffbb",
+          "lastSyncedAt": "2026-11-30T04:43:31.171Z"
         }
       ]
     },
