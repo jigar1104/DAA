@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-11-30T05:33:49.183Z",
+  "updatedAt": "2026-11-30T05:34:24.869Z",
   "problems": [
     {
       "frontendId": "179",
@@ -243,7 +243,7 @@
           "filename": "0769-max-chunks-to-make-sorted.cpp",
           "path": "0769-max-chunks-to-make-sorted/0769-max-chunks-to-make-sorted.cpp",
           "sha": "6ed0267907c1d06320b38c61d66bb3b904360541",
-          "lastSyncedAt": "2026-11-30T05:12:31.128Z"
+          "lastSyncedAt": "2026-11-30T05:34:24.869Z"
         }
       ]
     },
