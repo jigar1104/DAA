@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-11-30T04:42:11.022Z",
+  "updatedAt": "2026-11-30T04:43:10.365Z",
   "problems": [
     {
       "frontendId": "217",
@@ -24,6 +24,26 @@
           "path": "0217-contains-duplicate/0217-contains-duplicate.cpp",
           "sha": "468b4eeb02d03fcfe1791658582b335ef9bef110",
           "lastSyncedAt": "2026-11-30T04:42:11.022Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "792",
+      "title": "Number of Matching Subsequences",
+      "slug": "number-of-matching-subsequences",
+      "problemName": "0792-number-of-matching-subsequences",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-matching-subsequences/",
+      "folderPath": "0792-number-of-matching-subsequences/",
+      "readmePath": "0792-number-of-matching-subsequences/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0792-number-of-matching-subsequences.cpp",
+          "path": "0792-number-of-matching-subsequences/0792-number-of-matching-subsequences.cpp",
+          "sha": "dfd91df62f7e30077da52c4101ecc14a087572d5",
+          "lastSyncedAt": "2026-11-30T04:43:10.365Z"
         }
       ]
     }
