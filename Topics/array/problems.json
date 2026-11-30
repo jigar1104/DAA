@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-30T04:42:48.439Z",
+  "updatedAt": "2026-11-30T04:43:03.852Z",
   "problems": [
     {
       "frontendId": "217",
@@ -24,6 +24,26 @@
           "path": "0217-contains-duplicate/0217-contains-duplicate.cpp",
           "sha": "468b4eeb02d03fcfe1791658582b335ef9bef110",
           "lastSyncedAt": "2026-11-30T04:42:11.022Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1043",
+      "title": "Partition Array for Maximum Sum",
+      "slug": "partition-array-for-maximum-sum",
+      "problemName": "1043-partition-array-for-maximum-sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/partition-array-for-maximum-sum/",
+      "folderPath": "1043-partition-array-for-maximum-sum/",
+      "readmePath": "1043-partition-array-for-maximum-sum/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1043-partition-array-for-maximum-sum.cpp",
+          "path": "1043-partition-array-for-maximum-sum/1043-partition-array-for-maximum-sum.cpp",
+          "sha": "34757d837c7ce6a975e70a35b8b7afcdca90e834",
+          "lastSyncedAt": "2026-11-30T04:43:03.852Z"
         }
       ]
     },
