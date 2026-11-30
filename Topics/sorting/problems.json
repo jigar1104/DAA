@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-11-30T05:05:04.225Z",
+  "updatedAt": "2026-11-30T05:05:45.958Z",
   "problems": [
     {
       "frontendId": "217",
@@ -144,6 +144,26 @@
           "path": "1710-maximum-units-on-a-truck/1710-maximum-units-on-a-truck.cpp",
           "sha": "48ec4ab828b186601072e3d8fe581535e58b9096",
           "lastSyncedAt": "2026-11-30T05:05:04.225Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2037",
+      "title": "Minimum Number of Moves to Seat Everyone",
+      "slug": "minimum-number-of-moves-to-seat-everyone",
+      "problemName": "2037-minimum-number-of-moves-to-seat-everyone",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-number-of-moves-to-seat-everyone/",
+      "folderPath": "2037-minimum-number-of-moves-to-seat-everyone/",
+      "readmePath": "2037-minimum-number-of-moves-to-seat-everyone/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2037-minimum-number-of-moves-to-seat-everyone.cpp",
+          "path": "2037-minimum-number-of-moves-to-seat-everyone/2037-minimum-number-of-moves-to-seat-everyone.cpp",
+          "sha": "730c922cf60e2d87f010f0be1642cb30d6029dcc",
+          "lastSyncedAt": "2026-11-30T05:05:45.958Z"
         }
       ]
     }
