@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-30T05:10:04.450Z",
+  "updatedAt": "2026-11-30T05:10:29.343Z",
   "problems": [
     {
       "frontendId": "63",
@@ -284,6 +284,26 @@
           "path": "0792-number-of-matching-subsequences/0792-number-of-matching-subsequences.cpp",
           "sha": "dfd91df62f7e30077da52c4101ecc14a087572d5",
           "lastSyncedAt": "2026-11-30T05:01:15.930Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "861",
+      "title": "Score After Flipping Matrix",
+      "slug": "score-after-flipping-matrix",
+      "problemName": "0861-score-after-flipping-matrix",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/score-after-flipping-matrix/",
+      "folderPath": "0861-score-after-flipping-matrix/",
+      "readmePath": "0861-score-after-flipping-matrix/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0861-score-after-flipping-matrix.cpp",
+          "path": "0861-score-after-flipping-matrix/0861-score-after-flipping-matrix.cpp",
+          "sha": "0b8e228af885d1db8309aead70b3ed4f6c3caaf6",
+          "lastSyncedAt": "2026-11-30T05:10:29.343Z"
         }
       ]
     },
