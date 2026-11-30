@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-11-30T05:29:29.507Z",
+  "updatedAt": "2026-11-30T05:32:50.249Z",
   "problems": [
     {
       "frontendId": "11",
@@ -183,7 +183,7 @@
           "filename": "3633-earliest-finish-time-for-land-and-water-rides-i.cpp",
           "path": "3633-earliest-finish-time-for-land-and-water-rides-i/3633-earliest-finish-time-for-land-and-water-rides-i.cpp",
           "sha": "d3e087f24cddadbc33b4cbb0e355fd6fcbe27b47",
-          "lastSyncedAt": "2026-11-30T05:09:26.772Z"
+          "lastSyncedAt": "2026-11-30T05:32:50.249Z"
         }
       ]
     }
