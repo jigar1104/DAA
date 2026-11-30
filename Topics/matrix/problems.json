@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "matrix",
+    "name": "Matrix",
+    "tagId": "61053"
+  },
+  "updatedAt": "2026-11-30T05:02:39.492Z",
+  "problems": [
+    {
+      "frontendId": "64",
+      "title": "Minimum Path Sum",
+      "slug": "minimum-path-sum",
+      "problemName": "0064-minimum-path-sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-path-sum/",
+      "folderPath": "0064-minimum-path-sum/",
+      "readmePath": "0064-minimum-path-sum/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0064-minimum-path-sum.cpp",
+          "path": "0064-minimum-path-sum/0064-minimum-path-sum.cpp",
+          "sha": "8d9c2422c1fc2921ac0a1e0c5b1ade42e9d659c9",
+          "lastSyncedAt": "2026-11-30T05:02:39.492Z"
+        }
+      ]
+    }
+  ]
+}
