@@ -5,7 +5,7 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-11-30T06:07:19.892Z",
+  "updatedAt": "2026-11-30T06:07:41.657Z",
   "problems": [
     {
       "frontendId": "1738",
@@ -143,7 +143,7 @@
           "filename": "3719-longest-balanced-subarray-i.cpp",
           "path": "3719-longest-balanced-subarray-i/3719-longest-balanced-subarray-i.cpp",
           "sha": "f0b2ef5978c59094873c9eba1a7fca5e79e1274e",
-          "lastSyncedAt": "2026-11-30T05:21:18.371Z"
+          "lastSyncedAt": "2026-11-30T06:07:41.657Z"
         }
       ]
     },
