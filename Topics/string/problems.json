@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-11-30T05:03:43.610Z",
+  "updatedAt": "2026-11-30T05:06:49.888Z",
   "problems": [
     {
       "frontendId": "792",
@@ -44,6 +44,26 @@
           "path": "0942-di-string-match/0942-di-string-match.cpp",
           "sha": "914b335fbf6ce3721b2a1f8bd8595e853b12497a",
           "lastSyncedAt": "2026-11-30T05:03:43.610Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2900",
+      "title": "Longest Unequal Adjacent Groups Subsequence I",
+      "slug": "longest-unequal-adjacent-groups-subsequence-i",
+      "problemName": "2900-longest-unequal-adjacent-groups-subsequence-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-unequal-adjacent-groups-subsequence-i/",
+      "folderPath": "2900-longest-unequal-adjacent-groups-subsequence-i/",
+      "readmePath": "2900-longest-unequal-adjacent-groups-subsequence-i/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2900-longest-unequal-adjacent-groups-subsequence-i.cpp",
+          "path": "2900-longest-unequal-adjacent-groups-subsequence-i/2900-longest-unequal-adjacent-groups-subsequence-i.cpp",
+          "sha": "f497698f4f93e4fd77ab21107cee327ee1524a99",
+          "lastSyncedAt": "2026-11-30T05:06:49.888Z"
         }
       ]
     }
