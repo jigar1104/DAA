@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "longest-increasing-subsequence",
+    "name": "Longest Increasing Subsequence",
+    "tagId": "122079"
+  },
+  "updatedAt": "2026-11-30T05:13:33.336Z",
+  "problems": [
+    {
+      "frontendId": "646",
+      "title": "Maximum Length of Pair Chain",
+      "slug": "maximum-length-of-pair-chain",
+      "problemName": "0646-maximum-length-of-pair-chain",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-length-of-pair-chain/",
+      "folderPath": "0646-maximum-length-of-pair-chain/",
+      "readmePath": "0646-maximum-length-of-pair-chain/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0646-maximum-length-of-pair-chain.cpp",
+          "path": "0646-maximum-length-of-pair-chain/0646-maximum-length-of-pair-chain.cpp",
+          "sha": "be6ad0ee4c08e049a701c4620588f55abe3abbbb",
+          "lastSyncedAt": "2026-11-30T05:13:33.336Z"
+        }
+      ]
+    }
+  ]
+}
