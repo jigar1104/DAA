@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-30T04:42:25.756Z",
+  "updatedAt": "2026-11-30T04:42:48.439Z",
   "problems": [
     {
       "frontendId": "217",
@@ -24,6 +24,26 @@
           "path": "0217-contains-duplicate/0217-contains-duplicate.cpp",
           "sha": "468b4eeb02d03fcfe1791658582b335ef9bef110",
           "lastSyncedAt": "2026-11-30T04:42:11.022Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1395",
+      "title": "Count Number of Teams",
+      "slug": "count-number-of-teams",
+      "problemName": "1395-count-number-of-teams",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/count-number-of-teams/",
+      "folderPath": "1395-count-number-of-teams/",
+      "readmePath": "1395-count-number-of-teams/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1395-count-number-of-teams.cpp",
+          "path": "1395-count-number-of-teams/1395-count-number-of-teams.cpp",
+          "sha": "8db346104cdc0c9d3779e02e121c328b3287caa3",
+          "lastSyncedAt": "2026-11-30T04:42:48.439Z"
         }
       ]
     },
