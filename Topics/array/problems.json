@@ -5,8 +5,28 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-30T05:02:20.379Z",
+  "updatedAt": "2026-11-30T05:02:32.539Z",
   "problems": [
+    {
+      "frontendId": "120",
+      "title": "Triangle",
+      "slug": "triangle",
+      "problemName": "0120-triangle",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/triangle/",
+      "folderPath": "0120-triangle/",
+      "readmePath": "0120-triangle/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0120-triangle.cpp",
+          "path": "0120-triangle/0120-triangle.cpp",
+          "sha": "0323ffeb54797da8808e765aa9fabc8963d28ec2",
+          "lastSyncedAt": "2026-11-30T05:02:32.539Z"
+        }
+      ]
+    },
     {
       "frontendId": "152",
       "title": "Maximum Product Subarray",
