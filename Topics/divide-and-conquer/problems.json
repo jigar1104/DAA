@@ -5,8 +5,28 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-11-30T08:30:21.245Z",
+  "updatedAt": "2026-11-30T08:30:47.402Z",
   "problems": [
+    {
+      "frontendId": "53",
+      "title": "Maximum Subarray",
+      "slug": "maximum-subarray",
+      "problemName": "0053-maximum-subarray",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-subarray/",
+      "folderPath": "0053-maximum-subarray/",
+      "readmePath": "0053-maximum-subarray/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0053-maximum-subarray.cpp",
+          "path": "0053-maximum-subarray/0053-maximum-subarray.cpp",
+          "sha": "815fdfa34d9888788ec010a89a3a57c1e69f28d7",
+          "lastSyncedAt": "2026-11-30T08:30:47.402Z"
+        }
+      ]
+    },
     {
       "frontendId": "105",
       "title": "Construct Binary Tree from Preorder and Inorder Traversal",
