@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-30T05:14:37.691Z",
+  "updatedAt": "2026-11-30T05:15:01.055Z",
   "problems": [
     {
       "frontendId": "63",
@@ -244,6 +244,26 @@
           "path": "0553-optimal-division/0553-optimal-division.cpp",
           "sha": "21628f76ca66a5bf875c908148a89868d7a8890b",
           "lastSyncedAt": "2026-11-30T05:01:42.161Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "605",
+      "title": "Can Place Flowers",
+      "slug": "can-place-flowers",
+      "problemName": "0605-can-place-flowers",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/can-place-flowers/",
+      "folderPath": "0605-can-place-flowers/",
+      "readmePath": "0605-can-place-flowers/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0605-can-place-flowers.cpp",
+          "path": "0605-can-place-flowers/0605-can-place-flowers.cpp",
+          "sha": "d7da95b5b250839bfe63db696090c0c2063ac178",
+          "lastSyncedAt": "2026-11-30T05:15:01.055Z"
         }
       ]
     },
