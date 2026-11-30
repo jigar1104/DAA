@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-30T08:19:50.727Z",
+  "updatedAt": "2026-11-30T08:19:54.433Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1843,7 +1843,7 @@
           "filename": "3921-score-validator.cpp",
           "path": "3921-score-validator/3921-score-validator.cpp",
           "sha": "5c8ef1b97d65373cbb8e71c7e3bd5caa1c18db38",
-          "lastSyncedAt": "2026-11-30T06:05:30.263Z"
+          "lastSyncedAt": "2026-11-30T08:19:54.433Z"
         }
       ]
     }
