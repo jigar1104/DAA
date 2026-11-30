@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-11-30T06:02:33.205Z",
+  "updatedAt": "2026-11-30T06:06:27.100Z",
   "problems": [
     {
       "frontendId": "35",
@@ -23,7 +23,7 @@
           "filename": "0035-search-insert-position.cpp",
           "path": "0035-search-insert-position/0035-search-insert-position.cpp",
           "sha": "7d9c779bb28e4561aa6d52e6fcc3dde656b2e98d",
-          "lastSyncedAt": "2026-11-30T05:19:56.571Z"
+          "lastSyncedAt": "2026-11-30T06:06:27.100Z"
         }
       ]
     },
