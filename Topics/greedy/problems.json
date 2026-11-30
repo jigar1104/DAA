@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-11-30T05:59:29.574Z",
+  "updatedAt": "2026-11-30T05:59:43.577Z",
   "problems": [
     {
       "frontendId": "11",
@@ -483,7 +483,7 @@
           "filename": "0826-most-profit-assigning-work.cpp",
           "path": "0826-most-profit-assigning-work/0826-most-profit-assigning-work.cpp",
           "sha": "31fcb7bb056e0044d7ac5ca854c5aa1b98310ee9",
-          "lastSyncedAt": "2026-11-30T05:33:49.183Z"
+          "lastSyncedAt": "2026-11-30T05:59:43.577Z"
         }
       ]
     },
