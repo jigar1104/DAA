@@ -5,7 +5,7 @@
     "name": "Segment Tree",
     "tagId": "29"
   },
-  "updatedAt": "2026-11-30T05:01:01.363Z",
+  "updatedAt": "2026-11-30T05:20:53.673Z",
   "problems": [
     {
       "frontendId": "1395",
@@ -24,6 +24,26 @@
           "path": "1395-count-number-of-teams/1395-count-number-of-teams.cpp",
           "sha": "8db346104cdc0c9d3779e02e121c328b3287caa3",
           "lastSyncedAt": "2026-11-30T05:01:01.363Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3737",
+      "title": "Count Subarrays With Majority Element I",
+      "slug": "count-subarrays-with-majority-element-i",
+      "problemName": "3737-count-subarrays-with-majority-element-i",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/count-subarrays-with-majority-element-i/",
+      "folderPath": "3737-count-subarrays-with-majority-element-i/",
+      "readmePath": "3737-count-subarrays-with-majority-element-i/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3737-count-subarrays-with-majority-element-i.cpp",
+          "path": "3737-count-subarrays-with-majority-element-i/3737-count-subarrays-with-majority-element-i.cpp",
+          "sha": "f461cc241b810fa49a569699429ec63ac3c3cced",
+          "lastSyncedAt": "2026-11-30T05:20:53.673Z"
         }
       ]
     }
