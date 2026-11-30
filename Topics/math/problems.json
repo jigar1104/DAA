@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-11-30T05:04:50.993Z",
+  "updatedAt": "2026-11-30T05:12:13.020Z",
   "problems": [
     {
       "frontendId": "368",
@@ -44,6 +44,26 @@
           "path": "0553-optimal-division/0553-optimal-division.cpp",
           "sha": "21628f76ca66a5bf875c908148a89868d7a8890b",
           "lastSyncedAt": "2026-11-30T05:01:42.161Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "781",
+      "title": "Rabbits in Forest",
+      "slug": "rabbits-in-forest",
+      "problemName": "0781-rabbits-in-forest",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/rabbits-in-forest/",
+      "folderPath": "0781-rabbits-in-forest/",
+      "readmePath": "0781-rabbits-in-forest/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0781-rabbits-in-forest.cpp",
+          "path": "0781-rabbits-in-forest/0781-rabbits-in-forest.cpp",
+          "sha": "0cfca24ec2529b02740394933f000161fe811459",
+          "lastSyncedAt": "2026-11-30T05:12:13.020Z"
         }
       ]
     },
