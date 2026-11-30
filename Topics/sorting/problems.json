@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-11-30T05:55:54.143Z",
+  "updatedAt": "2026-11-30T05:56:06.840Z",
   "problems": [
     {
       "frontendId": "179",
@@ -603,7 +603,7 @@
           "filename": "3074-apple-redistribution-into-boxes.cpp",
           "path": "3074-apple-redistribution-into-boxes/3074-apple-redistribution-into-boxes.cpp",
           "sha": "dfd9780b2182ef02fa3533af954e689eae16f08e",
-          "lastSyncedAt": "2026-11-30T05:31:14.852Z"
+          "lastSyncedAt": "2026-11-30T05:56:06.840Z"
         }
       ]
     },
