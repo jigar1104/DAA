@@ -5,8 +5,28 @@
     "name": "Counting Sort",
     "tagId": "61072"
   },
-  "updatedAt": "2026-11-30T05:05:45.958Z",
+  "updatedAt": "2026-11-30T05:15:33.344Z",
   "problems": [
+    {
+      "frontendId": "561",
+      "title": "Array Partition",
+      "slug": "array-partition",
+      "problemName": "0561-array-partition",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/array-partition/",
+      "folderPath": "0561-array-partition/",
+      "readmePath": "0561-array-partition/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0561-array-partition.cpp",
+          "path": "0561-array-partition/0561-array-partition.cpp",
+          "sha": "0edd5662f3e45a14fc757b38e0a11d3d4200624b",
+          "lastSyncedAt": "2026-11-30T05:15:33.344Z"
+        }
+      ]
+    },
     {
       "frontendId": "2037",
       "title": "Minimum Number of Moves to Seat Everyone",
