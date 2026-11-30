@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-30T05:11:57.048Z",
+  "updatedAt": "2026-11-30T05:12:13.020Z",
   "problems": [
     {
       "frontendId": "63",
@@ -264,6 +264,26 @@
           "path": "0746-min-cost-climbing-stairs/0746-min-cost-climbing-stairs.cpp",
           "sha": "0e7a2a790a9976dcd9ca249ccb93d199630bc3bf",
           "lastSyncedAt": "2026-11-30T05:03:01.943Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "781",
+      "title": "Rabbits in Forest",
+      "slug": "rabbits-in-forest",
+      "problemName": "0781-rabbits-in-forest",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/rabbits-in-forest/",
+      "folderPath": "0781-rabbits-in-forest/",
+      "readmePath": "0781-rabbits-in-forest/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0781-rabbits-in-forest.cpp",
+          "path": "0781-rabbits-in-forest/0781-rabbits-in-forest.cpp",
+          "sha": "0cfca24ec2529b02740394933f000161fe811459",
+          "lastSyncedAt": "2026-11-30T05:12:13.020Z"
         }
       ]
     },
