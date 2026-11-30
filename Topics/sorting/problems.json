@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-11-30T05:07:41.974Z",
+  "updatedAt": "2026-11-30T05:08:24.223Z",
   "problems": [
     {
       "frontendId": "217",
@@ -224,6 +224,26 @@
           "path": "2357-make-array-zero-by-subtracting-equal-amounts/2357-make-array-zero-by-subtracting-equal-amounts.cpp",
           "sha": "06a9279d5de60553db5ff7d532f66cd94acd9e17",
           "lastSyncedAt": "2026-11-30T05:07:41.974Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2389",
+      "title": "Longest Subsequence With Limited Sum",
+      "slug": "longest-subsequence-with-limited-sum",
+      "problemName": "2389-longest-subsequence-with-limited-sum",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-subsequence-with-limited-sum/",
+      "folderPath": "2389-longest-subsequence-with-limited-sum/",
+      "readmePath": "2389-longest-subsequence-with-limited-sum/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2389-longest-subsequence-with-limited-sum.cpp",
+          "path": "2389-longest-subsequence-with-limited-sum/2389-longest-subsequence-with-limited-sum.cpp",
+          "sha": "ff49764fe652a6796fadaf3daec54ada325014ac",
+          "lastSyncedAt": "2026-11-30T05:08:24.223Z"
         }
       ]
     },
