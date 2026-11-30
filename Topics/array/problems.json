@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-30T05:18:46.967Z",
+  "updatedAt": "2026-11-30T05:18:59.418Z",
   "problems": [
     {
       "frontendId": "11",
@@ -1204,6 +1204,26 @@
           "path": "2706-buy-two-chocolates/2706-buy-two-chocolates.cpp",
           "sha": "19ac82d9efc683a839cc32834e0d369fc53ce041",
           "lastSyncedAt": "2026-11-30T05:07:15.573Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2798",
+      "title": "Number of Employees Who Met the Target",
+      "slug": "number-of-employees-who-met-the-target",
+      "problemName": "2798-number-of-employees-who-met-the-target",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-employees-who-met-the-target/",
+      "folderPath": "2798-number-of-employees-who-met-the-target/",
+      "readmePath": "2798-number-of-employees-who-met-the-target/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2798-number-of-employees-who-met-the-target.cpp",
+          "path": "2798-number-of-employees-who-met-the-target/2798-number-of-employees-who-met-the-target.cpp",
+          "sha": "b7bfadda0e39762df0e8a7ccd7f8782e694924f2",
+          "lastSyncedAt": "2026-11-30T05:18:59.418Z"
         }
       ]
     },
