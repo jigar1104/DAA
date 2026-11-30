@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-30T05:28:55.724Z",
+  "updatedAt": "2026-11-30T05:29:02.952Z",
   "problems": [
     {
       "frontendId": "1",
@@ -763,7 +763,7 @@
           "filename": "0746-min-cost-climbing-stairs.cpp",
           "path": "0746-min-cost-climbing-stairs/0746-min-cost-climbing-stairs.cpp",
           "sha": "0e7a2a790a9976dcd9ca249ccb93d199630bc3bf",
-          "lastSyncedAt": "2026-11-30T05:03:01.943Z"
+          "lastSyncedAt": "2026-11-30T05:29:02.952Z"
         }
       ]
     },
