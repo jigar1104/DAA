@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "eulers-totient-function",
+    "name": "Euler's Totient Function",
+    "tagId": "122046"
+  },
+  "updatedAt": "2026-11-30T06:14:30.926Z",
+  "problems": [
+    {
+      "frontendId": "372",
+      "title": "Super Pow",
+      "slug": "super-pow",
+      "problemName": "0372-super-pow",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/super-pow/",
+      "folderPath": "0372-super-pow/",
+      "readmePath": "0372-super-pow/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0372-super-pow.cpp",
+          "path": "0372-super-pow/0372-super-pow.cpp",
+          "sha": "c1f5d1566ac77de2b3910e4e1f3c23934c7a5a0f",
+          "lastSyncedAt": "2026-11-30T06:14:30.926Z"
+        }
+      ]
+    }
+  ]
+}
