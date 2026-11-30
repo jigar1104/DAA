@@ -5,8 +5,28 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-11-30T05:16:28.556Z",
+  "updatedAt": "2026-11-30T05:17:38.457Z",
   "problems": [
+    {
+      "frontendId": "179",
+      "title": "Largest Number",
+      "slug": "largest-number",
+      "problemName": "0179-largest-number",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/largest-number/",
+      "folderPath": "0179-largest-number/",
+      "readmePath": "0179-largest-number/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0179-largest-number.cpp",
+          "path": "0179-largest-number/0179-largest-number.cpp",
+          "sha": "de92df12d774144f070eafeef429d97c25b2c3bd",
+          "lastSyncedAt": "2026-11-30T05:17:38.457Z"
+        }
+      ]
+    },
     {
       "frontendId": "217",
       "title": "Contains Duplicate",
