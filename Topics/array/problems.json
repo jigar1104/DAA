@@ -5,8 +5,28 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-30T05:02:39.492Z",
+  "updatedAt": "2026-11-30T05:02:51.362Z",
   "problems": [
+    {
+      "frontendId": "63",
+      "title": "Unique Paths II",
+      "slug": "unique-paths-ii",
+      "problemName": "0063-unique-paths-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/unique-paths-ii/",
+      "folderPath": "0063-unique-paths-ii/",
+      "readmePath": "0063-unique-paths-ii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0063-unique-paths-ii.cpp",
+          "path": "0063-unique-paths-ii/0063-unique-paths-ii.cpp",
+          "sha": "ab04d9c70ccd2e7a292a71f056b7516b5ab3e26e",
+          "lastSyncedAt": "2026-11-30T05:02:51.362Z"
+        }
+      ]
+    },
     {
       "frontendId": "64",
       "title": "Minimum Path Sum",
