@@ -5,7 +5,7 @@
     "name": "Game Theory",
     "tagId": "61073"
   },
-  "updatedAt": "2026-11-30T05:47:42.456Z",
+  "updatedAt": "2026-11-30T08:00:38.520Z",
   "problems": [
     {
       "frontendId": "1690",
@@ -23,7 +23,7 @@
           "filename": "1690-stone-game-vii.cpp",
           "path": "1690-stone-game-vii/1690-stone-game-vii.cpp",
           "sha": "59a5df720ab030b631c64de1301fbe75e3c06bbf",
-          "lastSyncedAt": "2026-11-30T05:47:42.456Z"
+          "lastSyncedAt": "2026-11-30T08:00:38.520Z"
         }
       ]
     }
