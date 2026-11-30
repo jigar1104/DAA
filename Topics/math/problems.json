@@ -5,8 +5,28 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-11-30T04:42:25.756Z",
+  "updatedAt": "2026-11-30T04:43:45.023Z",
   "problems": [
+    {
+      "frontendId": "553",
+      "title": "Optimal Division",
+      "slug": "optimal-division",
+      "problemName": "0553-optimal-division",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/optimal-division/",
+      "folderPath": "0553-optimal-division/",
+      "readmePath": "0553-optimal-division/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0553-optimal-division.cpp",
+          "path": "0553-optimal-division/0553-optimal-division.cpp",
+          "sha": "21628f76ca66a5bf875c908148a89868d7a8890b",
+          "lastSyncedAt": "2026-11-30T04:43:45.023Z"
+        }
+      ]
+    },
     {
       "frontendId": "1690",
       "title": "Stone Game VII",
