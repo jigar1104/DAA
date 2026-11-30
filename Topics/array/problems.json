@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-30T08:20:47.977Z",
+  "updatedAt": "2026-11-30T08:21:07.428Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1783,7 +1783,7 @@
           "filename": "3737-count-subarrays-with-majority-element-i.cpp",
           "path": "3737-count-subarrays-with-majority-element-i/3737-count-subarrays-with-majority-element-i.cpp",
           "sha": "f461cc241b810fa49a569699429ec63ac3c3cced",
-          "lastSyncedAt": "2026-11-30T06:07:19.892Z"
+          "lastSyncedAt": "2026-11-30T08:21:07.428Z"
         }
       ]
     },
