@@ -5,8 +5,28 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-11-30T05:12:31.128Z",
+  "updatedAt": "2026-11-30T05:15:11.111Z",
   "problems": [
+    {
+      "frontendId": "581",
+      "title": "Shortest Unsorted Continuous Subarray",
+      "slug": "shortest-unsorted-continuous-subarray",
+      "problemName": "0581-shortest-unsorted-continuous-subarray",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/shortest-unsorted-continuous-subarray/",
+      "folderPath": "0581-shortest-unsorted-continuous-subarray/",
+      "readmePath": "0581-shortest-unsorted-continuous-subarray/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0581-shortest-unsorted-continuous-subarray.cpp",
+          "path": "0581-shortest-unsorted-continuous-subarray/0581-shortest-unsorted-continuous-subarray.cpp",
+          "sha": "eaf2da8792f8c8bc93e018f7cf71e00f0b7e29e4",
+          "lastSyncedAt": "2026-11-30T05:15:11.111Z"
+        }
+      ]
+    },
     {
       "frontendId": "769",
       "title": "Max Chunks To Make Sorted",
