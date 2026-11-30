@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-30T05:16:54.550Z",
+  "updatedAt": "2026-11-30T05:17:14.921Z",
   "problems": [
     {
       "frontendId": "63",
@@ -184,6 +184,26 @@
           "path": "0322-coin-change/0322-coin-change.cpp",
           "sha": "596150f3b0a6f60faef45e6ac28cb1c1a0e2bdd9",
           "lastSyncedAt": "2026-11-30T05:02:01.092Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "334",
+      "title": "Increasing Triplet Subsequence",
+      "slug": "increasing-triplet-subsequence",
+      "problemName": "0334-increasing-triplet-subsequence",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/increasing-triplet-subsequence/",
+      "folderPath": "0334-increasing-triplet-subsequence/",
+      "readmePath": "0334-increasing-triplet-subsequence/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0334-increasing-triplet-subsequence.cpp",
+          "path": "0334-increasing-triplet-subsequence/0334-increasing-triplet-subsequence.cpp",
+          "sha": "2ad87cb6048ecad703e56cd77005eb3cc2cc8693",
+          "lastSyncedAt": "2026-11-30T05:17:14.921Z"
         }
       ]
     },
