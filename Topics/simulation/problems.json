@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "simulation",
+    "name": "Simulation",
+    "tagId": "61055"
+  },
+  "updatedAt": "2026-11-30T05:07:41.974Z",
+  "problems": [
+    {
+      "frontendId": "2357",
+      "title": "Make Array Zero by Subtracting Equal Amounts",
+      "slug": "make-array-zero-by-subtracting-equal-amounts",
+      "problemName": "2357-make-array-zero-by-subtracting-equal-amounts",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/make-array-zero-by-subtracting-equal-amounts/",
+      "folderPath": "2357-make-array-zero-by-subtracting-equal-amounts/",
+      "readmePath": "2357-make-array-zero-by-subtracting-equal-amounts/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2357-make-array-zero-by-subtracting-equal-amounts.cpp",
+          "path": "2357-make-array-zero-by-subtracting-equal-amounts/2357-make-array-zero-by-subtracting-equal-amounts.cpp",
+          "sha": "06a9279d5de60553db5ff7d532f66cd94acd9e17",
+          "lastSyncedAt": "2026-11-30T05:07:41.974Z"
+        }
+      ]
+    }
+  ]
+}
