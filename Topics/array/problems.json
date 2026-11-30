@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-30T05:30:35.507Z",
+  "updatedAt": "2026-11-30T05:30:43.218Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1184,6 +1184,26 @@
           "path": "1985-find-the-kth-largest-integer-in-the-array/1985-find-the-kth-largest-integer-in-the-array.cpp",
           "sha": "399fadd5484a6de1a8f35caa2cee81dfb921738e",
           "lastSyncedAt": "2026-11-30T05:22:39.584Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2037",
+      "title": "Minimum Number of Moves to Seat Everyone",
+      "slug": "minimum-number-of-moves-to-seat-everyone",
+      "problemName": "2037-minimum-number-of-moves-to-seat-everyone",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-number-of-moves-to-seat-everyone/",
+      "folderPath": "2037-minimum-number-of-moves-to-seat-everyone/",
+      "readmePath": "2037-minimum-number-of-moves-to-seat-everyone/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2037-minimum-number-of-moves-to-seat-everyone.cpp",
+          "path": "2037-minimum-number-of-moves-to-seat-everyone/2037-minimum-number-of-moves-to-seat-everyone.cpp",
+          "sha": "730c922cf60e2d87f010f0be1642cb30d6029dcc",
+          "lastSyncedAt": "2026-11-30T05:30:43.218Z"
         }
       ]
     },
