@@ -5,7 +5,7 @@
     "name": "Trie",
     "tagId": "27"
   },
-  "updatedAt": "2026-11-30T04:43:10.365Z",
+  "updatedAt": "2026-11-30T04:58:26.265Z",
   "problems": [
     {
       "frontendId": "792",
@@ -23,7 +23,7 @@
           "filename": "0792-number-of-matching-subsequences.cpp",
           "path": "0792-number-of-matching-subsequences/0792-number-of-matching-subsequences.cpp",
           "sha": "dfd91df62f7e30077da52c4101ecc14a087572d5",
-          "lastSyncedAt": "2026-11-30T04:43:10.365Z"
+          "lastSyncedAt": "2026-11-30T04:58:26.265Z"
         }
       ]
     }
