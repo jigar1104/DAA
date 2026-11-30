@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-30T05:52:11.725Z",
+  "updatedAt": "2026-11-30T05:52:21.009Z",
   "problems": [
     {
       "frontendId": "1",
@@ -183,7 +183,7 @@
           "filename": "0064-minimum-path-sum.cpp",
           "path": "0064-minimum-path-sum/0064-minimum-path-sum.cpp",
           "sha": "8d9c2422c1fc2921ac0a1e0c5b1ade42e9d659c9",
-          "lastSyncedAt": "2026-11-30T05:28:47.736Z"
+          "lastSyncedAt": "2026-11-30T05:52:21.009Z"
         }
       ]
     },
