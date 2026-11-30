@@ -5,7 +5,7 @@
     "name": "Polygons",
     "tagId": "122071"
   },
-  "updatedAt": "2026-11-30T05:04:00.655Z",
+  "updatedAt": "2026-11-30T05:19:18.948Z",
   "problems": [
     {
       "frontendId": "976",
@@ -24,6 +24,26 @@
           "path": "0976-largest-perimeter-triangle/0976-largest-perimeter-triangle.cpp",
           "sha": "e9847fc267f8255d5540a2cad7b7465688ceb3fa",
           "lastSyncedAt": "2026-11-30T05:04:00.655Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3024",
+      "title": "Type of Triangle",
+      "slug": "type-of-triangle",
+      "problemName": "3024-type-of-triangle",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/type-of-triangle/",
+      "folderPath": "3024-type-of-triangle/",
+      "readmePath": "3024-type-of-triangle/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3024-type-of-triangle.cpp",
+          "path": "3024-type-of-triangle/3024-type-of-triangle.cpp",
+          "sha": "310b90f6e7cafafbe8879335cc8607b1421f9bf7",
+          "lastSyncedAt": "2026-11-30T05:19:18.948Z"
         }
       ]
     }
