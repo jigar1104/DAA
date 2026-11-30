@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-30T05:03:01.943Z",
+  "updatedAt": "2026-11-30T05:03:14.692Z",
   "problems": [
     {
       "frontendId": "63",
@@ -44,6 +44,26 @@
           "path": "0064-minimum-path-sum/0064-minimum-path-sum.cpp",
           "sha": "8d9c2422c1fc2921ac0a1e0c5b1ade42e9d659c9",
           "lastSyncedAt": "2026-11-30T05:02:39.492Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "119",
+      "title": "Pascal's Triangle II",
+      "slug": "pascals-triangle-ii",
+      "problemName": "0119-pascals-triangle-ii",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/pascals-triangle-ii/",
+      "folderPath": "0119-pascals-triangle-ii/",
+      "readmePath": "0119-pascals-triangle-ii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0119-pascals-triangle-ii.cpp",
+          "path": "0119-pascals-triangle-ii/0119-pascals-triangle-ii.cpp",
+          "sha": "e37a856e1c5901521902b106d4239c4bc28ff4c3",
+          "lastSyncedAt": "2026-11-30T05:03:14.692Z"
         }
       ]
     },
