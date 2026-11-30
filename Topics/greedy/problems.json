@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-11-30T08:12:48.617Z",
+  "updatedAt": "2026-11-30T08:13:49.843Z",
   "problems": [
     {
       "frontendId": "11",
@@ -1023,7 +1023,7 @@
           "filename": "3684-maximize-sum-of-at-most-k-distinct-elements.cpp",
           "path": "3684-maximize-sum-of-at-most-k-distinct-elements/3684-maximize-sum-of-at-most-k-distinct-elements.cpp",
           "sha": "5bb029dcba7dc71a78bd1cf9c0e93e1f44090db8",
-          "lastSyncedAt": "2026-11-30T05:58:46.591Z"
+          "lastSyncedAt": "2026-11-30T08:13:49.843Z"
         }
       ]
     },
