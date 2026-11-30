@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-11-30T05:48:59.236Z",
+  "updatedAt": "2026-11-30T05:49:23.730Z",
   "problems": [
     {
       "frontendId": "45",
@@ -423,7 +423,7 @@
           "filename": "0792-number-of-matching-subsequences.cpp",
           "path": "0792-number-of-matching-subsequences/0792-number-of-matching-subsequences.cpp",
           "sha": "dfd91df62f7e30077da52c4101ecc14a087572d5",
-          "lastSyncedAt": "2026-11-30T05:27:30.544Z"
+          "lastSyncedAt": "2026-11-30T05:49:23.730Z"
         }
       ]
     },
