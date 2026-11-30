@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-11-30T05:01:53.037Z",
+  "updatedAt": "2026-11-30T05:02:01.092Z",
   "problems": [
     {
       "frontendId": "152",
@@ -44,6 +44,26 @@
           "path": "0309-best-time-to-buy-and-sell-stock-with-cooldown/0309-best-time-to-buy-and-sell-stock-with-cooldown.cpp",
           "sha": "7b550252fcaae8c49f6066db34945a2297762209",
           "lastSyncedAt": "2026-11-30T05:01:53.037Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "322",
+      "title": "Coin Change",
+      "slug": "coin-change",
+      "problemName": "0322-coin-change",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/coin-change/",
+      "folderPath": "0322-coin-change/",
+      "readmePath": "0322-coin-change/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0322-coin-change.cpp",
+          "path": "0322-coin-change/0322-coin-change.cpp",
+          "sha": "596150f3b0a6f60faef45e6ac28cb1c1a0e2bdd9",
+          "lastSyncedAt": "2026-11-30T05:02:01.092Z"
         }
       ]
     },
