@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-11-30T05:54:28.178Z",
+  "updatedAt": "2026-11-30T05:54:58.780Z",
   "problems": [
     {
       "frontendId": "179",
@@ -383,7 +383,7 @@
           "filename": "1710-maximum-units-on-a-truck.cpp",
           "path": "1710-maximum-units-on-a-truck/1710-maximum-units-on-a-truck.cpp",
           "sha": "48ec4ab828b186601072e3d8fe581535e58b9096",
-          "lastSyncedAt": "2026-11-30T05:30:25.837Z"
+          "lastSyncedAt": "2026-11-30T05:54:58.780Z"
         }
       ]
     },
