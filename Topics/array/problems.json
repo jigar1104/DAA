@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-30T05:35:03.901Z",
+  "updatedAt": "2026-11-30T05:35:20.546Z",
   "problems": [
     {
       "frontendId": "1",
@@ -683,7 +683,7 @@
           "filename": "0624-maximum-distance-in-arrays.cpp",
           "path": "0624-maximum-distance-in-arrays/0624-maximum-distance-in-arrays.cpp",
           "sha": "84e474dd003be45948b60dee68e282a312752176",
-          "lastSyncedAt": "2026-11-30T05:13:57.792Z"
+          "lastSyncedAt": "2026-11-30T05:35:20.546Z"
         }
       ]
     },
