@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-30T04:43:31.171Z",
+  "updatedAt": "2026-11-30T04:43:45.023Z",
   "problems": [
     {
       "frontendId": "217",
@@ -44,6 +44,26 @@
           "path": "0518-coin-change-ii/0518-coin-change-ii.cpp",
           "sha": "e13f0b01c97fd5b970cbf95327448e730190ffbb",
           "lastSyncedAt": "2026-11-30T04:43:31.171Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "553",
+      "title": "Optimal Division",
+      "slug": "optimal-division",
+      "problemName": "0553-optimal-division",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/optimal-division/",
+      "folderPath": "0553-optimal-division/",
+      "readmePath": "0553-optimal-division/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0553-optimal-division.cpp",
+          "path": "0553-optimal-division/0553-optimal-division.cpp",
+          "sha": "21628f76ca66a5bf875c908148a89868d7a8890b",
+          "lastSyncedAt": "2026-11-30T04:43:45.023Z"
         }
       ]
     },
