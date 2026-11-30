@@ -5,7 +5,7 @@
     "name": "Binary Search Tree",
     "tagId": "30"
   },
-  "updatedAt": "2026-11-30T06:11:06.058Z",
+  "updatedAt": "2026-11-30T08:23:44.596Z",
   "problems": [
     {
       "frontendId": "1382",
@@ -23,7 +23,7 @@
           "filename": "1382-balance-a-binary-search-tree.cpp",
           "path": "1382-balance-a-binary-search-tree/1382-balance-a-binary-search-tree.cpp",
           "sha": "5a5d3dcb9dd9590538f010902761b96364710508",
-          "lastSyncedAt": "2026-11-30T06:11:06.058Z"
+          "lastSyncedAt": "2026-11-30T08:23:44.596Z"
         }
       ]
     }
