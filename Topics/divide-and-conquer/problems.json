@@ -5,8 +5,28 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-11-30T05:20:53.673Z",
+  "updatedAt": "2026-11-30T05:21:18.371Z",
   "problems": [
+    {
+      "frontendId": "3719",
+      "title": "Longest Balanced Subarray I",
+      "slug": "longest-balanced-subarray-i",
+      "problemName": "3719-longest-balanced-subarray-i",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-balanced-subarray-i/",
+      "folderPath": "3719-longest-balanced-subarray-i/",
+      "readmePath": "3719-longest-balanced-subarray-i/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3719-longest-balanced-subarray-i.cpp",
+          "path": "3719-longest-balanced-subarray-i/3719-longest-balanced-subarray-i.cpp",
+          "sha": "f0b2ef5978c59094873c9eba1a7fca5e79e1274e",
+          "lastSyncedAt": "2026-11-30T05:21:18.371Z"
+        }
+      ]
+    },
     {
       "frontendId": "3737",
       "title": "Count Subarrays With Majority Element I",
