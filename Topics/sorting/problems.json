@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-11-30T05:28:32.608Z",
+  "updatedAt": "2026-11-30T05:29:19.907Z",
   "problems": [
     {
       "frontendId": "179",
@@ -363,7 +363,7 @@
           "filename": "1403-minimum-subsequence-in-non-increasing-order.cpp",
           "path": "1403-minimum-subsequence-in-non-increasing-order/1403-minimum-subsequence-in-non-increasing-order.cpp",
           "sha": "b197f2d69442c76a6f86fc5e7c4598ef952c80d3",
-          "lastSyncedAt": "2026-11-30T05:03:31.192Z"
+          "lastSyncedAt": "2026-11-30T05:29:19.907Z"
         }
       ]
     },
