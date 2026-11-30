@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-11-30T06:03:50.618Z",
+  "updatedAt": "2026-11-30T06:04:04.372Z",
   "problems": [
     {
       "frontendId": "45",
@@ -283,7 +283,7 @@
           "filename": "0376-wiggle-subsequence.cpp",
           "path": "0376-wiggle-subsequence/0376-wiggle-subsequence.cpp",
           "sha": "b52663c89f7e9fdfeaf6946ea467fd95fa25f203",
-          "lastSyncedAt": "2026-11-30T05:16:54.550Z"
+          "lastSyncedAt": "2026-11-30T06:04:04.372Z"
         }
       ]
     },
