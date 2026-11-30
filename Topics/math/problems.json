@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-11-30T08:24:23.651Z",
+  "updatedAt": "2026-11-30T08:26:02.651Z",
   "problems": [
     {
       "frontendId": "368",
@@ -43,7 +43,7 @@
           "filename": "0372-super-pow.cpp",
           "path": "0372-super-pow/0372-super-pow.cpp",
           "sha": "c1f5d1566ac77de2b3910e4e1f3c23934c7a5a0f",
-          "lastSyncedAt": "2026-11-30T06:14:30.926Z"
+          "lastSyncedAt": "2026-11-30T08:26:02.651Z"
         }
       ]
     },
