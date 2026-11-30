@@ -5,7 +5,7 @@
     "name": "Counting",
     "tagId": "61062"
   },
-  "updatedAt": "2026-11-30T08:21:07.428Z",
+  "updatedAt": "2026-11-30T08:26:28.549Z",
   "problems": [
     {
       "frontendId": "347",
@@ -23,7 +23,7 @@
           "filename": "0347-top-k-frequent-elements.cpp",
           "path": "0347-top-k-frequent-elements/0347-top-k-frequent-elements.cpp",
           "sha": "d09f2f5587ea8c1087d12b8f6829748ae9a679f9",
-          "lastSyncedAt": "2026-11-30T06:14:52.738Z"
+          "lastSyncedAt": "2026-11-30T08:26:28.549Z"
         }
       ]
     },
