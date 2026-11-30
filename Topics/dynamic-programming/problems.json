@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-11-30T08:24:32.637Z",
+  "updatedAt": "2026-11-30T08:30:47.402Z",
   "problems": [
     {
       "frontendId": "45",
@@ -24,6 +24,26 @@
           "path": "0045-jump-game-ii/0045-jump-game-ii.cpp",
           "sha": "85118399a9301f8e6f044768089e9ecea3d529cf",
           "lastSyncedAt": "2026-11-30T08:19:36.111Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "53",
+      "title": "Maximum Subarray",
+      "slug": "maximum-subarray",
+      "problemName": "0053-maximum-subarray",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-subarray/",
+      "folderPath": "0053-maximum-subarray/",
+      "readmePath": "0053-maximum-subarray/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0053-maximum-subarray.cpp",
+          "path": "0053-maximum-subarray/0053-maximum-subarray.cpp",
+          "sha": "815fdfa34d9888788ec010a89a3a57c1e69f28d7",
+          "lastSyncedAt": "2026-11-30T08:30:47.402Z"
         }
       ]
     },
