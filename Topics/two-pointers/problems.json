@@ -5,8 +5,28 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-11-30T05:09:26.772Z",
+  "updatedAt": "2026-11-30T05:11:30.072Z",
   "problems": [
+    {
+      "frontendId": "826",
+      "title": "Most Profit Assigning Work",
+      "slug": "most-profit-assigning-work",
+      "problemName": "0826-most-profit-assigning-work",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/most-profit-assigning-work/",
+      "folderPath": "0826-most-profit-assigning-work/",
+      "readmePath": "0826-most-profit-assigning-work/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0826-most-profit-assigning-work.cpp",
+          "path": "0826-most-profit-assigning-work/0826-most-profit-assigning-work.cpp",
+          "sha": "31fcb7bb056e0044d7ac5ca854c5aa1b98310ee9",
+          "lastSyncedAt": "2026-11-30T05:11:30.072Z"
+        }
+      ]
+    },
     {
       "frontendId": "942",
       "title": "DI String Match",
