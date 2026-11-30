@@ -5,8 +5,28 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-30T05:18:33.833Z",
+  "updatedAt": "2026-11-30T05:18:46.967Z",
   "problems": [
+    {
+      "frontendId": "11",
+      "title": "Container With Most Water",
+      "slug": "container-with-most-water",
+      "problemName": "0011-container-with-most-water",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/container-with-most-water/",
+      "folderPath": "0011-container-with-most-water/",
+      "readmePath": "0011-container-with-most-water/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0011-container-with-most-water.cpp",
+          "path": "0011-container-with-most-water/0011-container-with-most-water.cpp",
+          "sha": "6ccdcea7eaa4546dfcf172425fe24fe8ad5a0eea",
+          "lastSyncedAt": "2026-11-30T05:18:46.967Z"
+        }
+      ]
+    },
     {
       "frontendId": "45",
       "title": "Jump Game II",
