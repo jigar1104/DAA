@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-30T05:07:41.974Z",
+  "updatedAt": "2026-11-30T05:08:10.125Z",
   "problems": [
     {
       "frontendId": "63",
@@ -584,6 +584,26 @@
           "path": "2357-make-array-zero-by-subtracting-equal-amounts/2357-make-array-zero-by-subtracting-equal-amounts.cpp",
           "sha": "06a9279d5de60553db5ff7d532f66cd94acd9e17",
           "lastSyncedAt": "2026-11-30T05:07:41.974Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2383",
+      "title": "Minimum Hours of Training to Win a Competition",
+      "slug": "minimum-hours-of-training-to-win-a-competition",
+      "problemName": "2383-minimum-hours-of-training-to-win-a-competition",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-hours-of-training-to-win-a-competition/",
+      "folderPath": "2383-minimum-hours-of-training-to-win-a-competition/",
+      "readmePath": "2383-minimum-hours-of-training-to-win-a-competition/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2383-minimum-hours-of-training-to-win-a-competition.cpp",
+          "path": "2383-minimum-hours-of-training-to-win-a-competition/2383-minimum-hours-of-training-to-win-a-competition.cpp",
+          "sha": "a348572091ed6df5ac20ea8c0ecd23fa1c2de335",
+          "lastSyncedAt": "2026-11-30T05:08:10.125Z"
         }
       ]
     },
