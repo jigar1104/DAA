@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-11-30T05:20:53.673Z",
+  "updatedAt": "2026-11-30T05:21:18.371Z",
   "problems": [
     {
       "frontendId": "2389",
@@ -24,6 +24,26 @@
           "path": "2389-longest-subsequence-with-limited-sum/2389-longest-subsequence-with-limited-sum.cpp",
           "sha": "ff49764fe652a6796fadaf3daec54ada325014ac",
           "lastSyncedAt": "2026-11-30T05:08:24.223Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3719",
+      "title": "Longest Balanced Subarray I",
+      "slug": "longest-balanced-subarray-i",
+      "problemName": "3719-longest-balanced-subarray-i",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-balanced-subarray-i/",
+      "folderPath": "3719-longest-balanced-subarray-i/",
+      "readmePath": "3719-longest-balanced-subarray-i/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3719-longest-balanced-subarray-i.cpp",
+          "path": "3719-longest-balanced-subarray-i/3719-longest-balanced-subarray-i.cpp",
+          "sha": "f0b2ef5978c59094873c9eba1a7fca5e79e1274e",
+          "lastSyncedAt": "2026-11-30T05:21:18.371Z"
         }
       ]
     },
