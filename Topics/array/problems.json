@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-30T05:02:01.092Z",
+  "updatedAt": "2026-11-30T05:02:20.379Z",
   "problems": [
     {
       "frontendId": "152",
@@ -84,6 +84,26 @@
           "path": "0322-coin-change/0322-coin-change.cpp",
           "sha": "596150f3b0a6f60faef45e6ac28cb1c1a0e2bdd9",
           "lastSyncedAt": "2026-11-30T05:02:01.092Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "368",
+      "title": "Largest Divisible Subset",
+      "slug": "largest-divisible-subset",
+      "problemName": "0368-largest-divisible-subset",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/largest-divisible-subset/",
+      "folderPath": "0368-largest-divisible-subset/",
+      "readmePath": "0368-largest-divisible-subset/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0368-largest-divisible-subset.cpp",
+          "path": "0368-largest-divisible-subset/0368-largest-divisible-subset.cpp",
+          "sha": "2b0aa055172e4d818db81c326a8a8124a233b2fa",
+          "lastSyncedAt": "2026-11-30T05:02:20.379Z"
         }
       ]
     },
