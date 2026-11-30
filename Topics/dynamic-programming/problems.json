@@ -5,8 +5,28 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-11-30T05:18:22.633Z",
+  "updatedAt": "2026-11-30T05:18:33.833Z",
   "problems": [
+    {
+      "frontendId": "45",
+      "title": "Jump Game II",
+      "slug": "jump-game-ii",
+      "problemName": "0045-jump-game-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/jump-game-ii/",
+      "folderPath": "0045-jump-game-ii/",
+      "readmePath": "0045-jump-game-ii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0045-jump-game-ii.cpp",
+          "path": "0045-jump-game-ii/0045-jump-game-ii.cpp",
+          "sha": "85118399a9301f8e6f044768089e9ecea3d529cf",
+          "lastSyncedAt": "2026-11-30T05:18:33.833Z"
+        }
+      ]
+    },
     {
       "frontendId": "55",
       "title": "Jump Game",
