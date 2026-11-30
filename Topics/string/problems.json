@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-11-30T05:17:38.457Z",
+  "updatedAt": "2026-11-30T05:19:06.508Z",
   "problems": [
     {
       "frontendId": "179",
@@ -84,6 +84,26 @@
           "path": "2900-longest-unequal-adjacent-groups-subsequence-i/2900-longest-unequal-adjacent-groups-subsequence-i.cpp",
           "sha": "f497698f4f93e4fd77ab21107cee327ee1524a99",
           "lastSyncedAt": "2026-11-30T05:06:49.888Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3921",
+      "title": "Score Validator",
+      "slug": "score-validator",
+      "problemName": "3921-score-validator",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/score-validator/",
+      "folderPath": "3921-score-validator/",
+      "readmePath": "3921-score-validator/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3921-score-validator.cpp",
+          "path": "3921-score-validator/3921-score-validator.cpp",
+          "sha": "5c8ef1b97d65373cbb8e71c7e3bd5caa1c18db38",
+          "lastSyncedAt": "2026-11-30T05:19:06.508Z"
         }
       ]
     }
